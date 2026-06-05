@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — DCodeXperts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <a href="index.html" class="brand"><img src="assets/images/logo-light.png" alt="logo"></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="careers.html" class="nav-link">Careers</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="contact.html" class="btn btn-cta">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <h1>Get In Touch</h1>
+    </section>
+
+    <section class="section grid-2">
+      <div>
+        <h3>Contact Information</h3>
+        <p><strong>Phone:</strong> +91 93454 08709</p>
+        <p><strong>Email:</strong> <a href="mailto:dcodexperts@outlook.com">dcodexperts@outlook.com</a></p>
+        <p><strong>Address:</strong> No-29, Astitva Front House, Raghavendra Nagar Layout, Pollachi Road, Echanari, Coimbatore – 641021</p>
+        <p><strong>Business Hours:</strong> Mon–Sat, 9:00 AM – 6:00 PM IST</p>
+      </div>
+
+      <div>
+        <form id="contactForm" class="card glass light">
+          <label>Full Name<input type="text" name="name" required></label>
+          <label>Organization Name<input type="text" name="org"></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Phone<input type="tel" name="phone"></label>
+          <label>Service Interested In
+            <select name="service">
+              <option>Medical Coding Training</option>
+              <option>Project Coding</option>
+              <option>Consulting</option>
+              <option>Hiring</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="4"></textarea></label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="muted">We typically respond within 24 hours.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Location</h3>
+      <div class="map-responsive card glass light" aria-hidden="false">
+        <iframe
+          title="DCodeXperts location map"
+          src="https://www.google.com/maps?q=No-29%2C%20Astitva%20Front%20House%2C%20Raghavendra%20Nagar%20Layout%2C%20Pollachi%20Road%2C%20Echanari%2C%20Coimbatore%20641021&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          aria-label="Map showing DCodeXperts Claim Services location">
+        </iframe>
+      </div>
+      <p class="muted">Address: No-29, Astitva Front House, Raghavendra Nagar Layout, Pollachi Road, Echanari, Coimbatore – 641021</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><img src="assets/images/logo-light.png" alt="logo"></div>
+      <div><h4>Quick Links</h4><nav class="footer-nav"><a href="index.html">Home</a></nav></div>
+      <div><h4>Contact</h4><p>+91 93454 08709</p></div>
+    </div>
+    <div class="footer-bottom">© 2026 DCodeXperts Claim Services. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
